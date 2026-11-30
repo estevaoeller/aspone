@@ -157,3 +157,9 @@ Esta frente detalha MEM-01 a MEM-06 e DIS-04 do [backlog existente](../backlog.m
 - [Protocolo de avaliação](extracao-operacional/avaliacao.md): resultados esperados, validações, revisão humana e continuidade.
 
 Estado: REQUIRES_REVIEW. Artefatos preparados, execução com modelo e piloto real ainda pendentes. Taxonomia temática continua em aberto.
+
+## 12. Contexto antes da extração
+
+A memória operacional depende de um [cadastro compartilhado de projetos, pessoas e organizações](../contexto/projetos-pessoas-relacoes.md). Antes de interpretar mensagens, resolver a identidade da fonte e do remetente, recuperar o vínculo da conversa com o projeto e selecionar os papéis e relações pertinentes ao período. Uma pessoa ou cliente pode participar de vários projetos, com vínculos próprios; não transferir automaticamente responsabilidades entre eles. Contexto ajuda a interpretação, mas não comprova execução, decisão ou autorização. A taxonomia dos papéis e assuntos permanece em revisão.
+
+A versão 0.1 recebe esse contexto mínimo via author_id, scope_id e context_notes, sem alterar o schema de saída. O contrato estruturado de contexto será refinado após experimentação.
