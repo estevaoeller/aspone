@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.1-candidate",
+  "synthetic": true,
+  "review_status": "REQUIRES_REVIEW",
+  "people": [
+    {
+      "id": "PES-01",
+      "name": "Ana"
+    },
+    {
+      "id": "PES-02",
+      "name": "Bruno"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "ORG-01",
+      "name": "Município X"
+    },
+    {
+      "id": "ORG-02",
+      "name": "Empresa Y"
+    },
+    {
+      "id": "ORG-03",
+      "name": "Empresa Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ-01",
+      "name": "Projeto Alfa"
+    },
+    {
+      "id": "PRJ-02",
+      "name": "Projeto Beta"
+    }
+  ],
+  "participations": [
+    {
+      "id": "PAR-01",
+      "person_id": "PES-01",
+      "project_id": "PRJ-01",
+      "assignments": [
+        {
+          "role": "Coordenação",
+          "valid_from": "2026-01-01",
+          "valid_to": null
+        },
+        {
+          "role": "Revisão técnica",
+          "valid_from": "2026-01-01",
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "id": "PAR-02",
+      "person_id": "PES-01",
+      "project_id": "PRJ-02",
+      "assignments": [
+        {
+          "role": "Especialista",
+          "valid_from": "2026-03-01",
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "id": "PAR-03",
+      "person_id": "PES-02",
+      "project_id": "PRJ-01",
+      "assignments": [
+        {
+          "role": "Modelagem"
+        }
+      ]
+    },
+    {
+      "id": "PAR-04",
+      "person_id": "PES-02",
+      "project_id": "PRJ-02",
+      "assignments": [
+        {
+          "role": "Revisão"
+        }
+      ]
+    }
+  ],
+  "institutional_links": [
+    {
+      "project_id": "PRJ-01",
+      "organization_id": "ORG-01",
+      "roles": [
+        "Cliente"
+      ]
+    },
+    {
+      "project_id": "PRJ-02",
+      "organization_id": "ORG-01",
+      "roles": [
+        "Cliente"
+      ]
+    },
+    {
+      "project_id": "PRJ-01",
+      "organization_id": "ORG-02",
+      "roles": [
+        "Parceira via consórcio"
+      ]
+    },
+    {
+      "project_id": "PRJ-02",
+      "organization_id": "ORG-02",
+      "roles": [
+        "Parceira direta"
+      ]
+    }
+  ],
+  "consortia": [
+    {
+      "id": "CON-01",
+      "name": "Consórcio C",
+      "members": [
+        "ORG-02",
+        "ORG-03"
+      ],
+      "project_ids": [
+        "PRJ-01"
+      ]
+    }
+  ],
+  "affiliations": [
+    {
+      "person_id": "PES-02",
+      "organization_id": "ORG-02"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "CNV-01",
+      "namespace": "example:whatsapp:account-a",
+      "external_id": "synthetic-group-alfa",
+      "project_ids": [
+        "PRJ-01"
+      ]
+    },
+    {
+      "id": "CNV-02",
+      "namespace": "example:whatsapp:account-a",
+      "external_id": "synthetic-group-beta",
+      "project_ids": [
+        "PRJ-02"
+      ]
+    }
+  ],
+  "external_identifiers": [
+    {
+      "entity_id": "PES-01",
+      "namespace": "example:whatsapp:account-a",
+      "kind": "lid",
+      "value": "synthetic-lid-a",
+      "review_status": "HUMAN_VALIDATED"
+    },
+    {
+      "entity_id": "PES-01",
+      "namespace": "example:email:tenant-a",
+      "kind": "email",
+      "value": "ana@example.invalid",
+      "review_status": "HUMAN_VALIDATED"
+    }
+  ],
+  "example_notes": [
+    "IDs curtos são apenas exemplos, não padrão físico.",
+    "Relações e papéis sintéticos; registros reais exigem evidências, revisão e vigência quando disponíveis.",
+    "A resolução do identificador de Ana não transfere o papel de Alfa para Beta."
+  ]
+}
