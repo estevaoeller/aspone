@@ -105,3 +105,7 @@ A sequência é proposta para revisão. Não existe prazo ou prioridade de entre
 ## Detalhamento dos itens MEM-01 a MEM-06 (30/11/2026)
 
 A proposta [Memória operacional e camada Prata](conhecimento/memoria-operacional.md) reúne o desenho, ontologia candidata, registros, processamento diário e critérios de experimentação para os itens existentes. A taxonomia temática será revisada com os casos reais autorizados; o piloto começa com uma conversa administrativa, depois outros projetos. Nenhum item de implementação foi concluído por esta documentação.
+
+## Cadastro compartilhado aplicado ao piloto (30/11/2026)
+
+O [modelo de projetos, pessoas e relações](contexto/projetos-pessoas-relacoes.md) detalha CTX-01, CTX-02 e CTX-05, com dependências de MEM-01, MEM-04 e MEM-05. Próximo teste: montar contexto privado mínimo da conversa administrativa autorizada, distinguir projeto de rotina, confirmar identidades e vínculos, depois testar dois projetos com pessoas e organizações em comum. Não marcar implementação concluída; cadastro real, revisão e testes continuam pendentes.
