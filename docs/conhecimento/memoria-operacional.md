@@ -148,3 +148,12 @@ Este documento não autoriza processamento externo de dados privados, alteraçõ
 ## 10. Relações com o backlog
 
 Esta frente detalha MEM-01 a MEM-06 e DIS-04 do [backlog existente](../backlog.md), sem criar um backlog concorrente. O piloto deve alimentar a evolução dos contratos gerais do ASPONE, não criar uma ontologia incompatível para cada aplicativo.
+
+## 11. Extrator experimental v0.1
+
+- [Prompt portátil](extracao-operacional/prompt.md): instruções de extração e contrato de entrada.
+- [Schema JSON de saída](extracao-operacional/output.schema.json): candidatos estruturados, evidências, estados e vínculos.
+- [Amostra sintética](extracao-operacional/input.synthetic.json): teste inicial sem dados privados.
+- [Protocolo de avaliação](extracao-operacional/avaliacao.md): resultados esperados, validações, revisão humana e continuidade.
+
+Estado: REQUIRES_REVIEW. Artefatos preparados, execução com modelo e piloto real ainda pendentes. Taxonomia temática continua em aberto.
