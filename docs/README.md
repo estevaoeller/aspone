@@ -45,3 +45,7 @@ Esta árvore é a fonte versionada de documentação de produto, arquitetura e e
 - [Implementação incremental](conhecimento/implementacao-camada-estruturada.md): código, IA, curadoria e piloto.
 
 Todos os três documentos permanecem `REQUIRES_REVIEW`.
+
+## Memória operacional (30/11/2026)
+
+- [Memória operacional e camada Prata](conhecimento/memoria-operacional.md): primeiro caso de aplicação dos contratos de conhecimento, com diagrama SVG, ontologia candidata e plano de experimentação.
