@@ -101,3 +101,7 @@ A sequência é proposta para revisão. Não existe prazo ou prioridade de entre
 - [Contexto compartilhado](contexto/README.md)
 - [Consolidação e correção](conhecimento/README.md)
 - [Arquitetura](arquitetura.md)
+
+## Detalhamento dos itens MEM-01 a MEM-06 (30/11/2026)
+
+A proposta [Memória operacional e camada Prata](conhecimento/memoria-operacional.md) reúne o desenho, ontologia candidata, registros, processamento diário e critérios de experimentação para os itens existentes. A taxonomia temática será revisada com os casos reais autorizados; o piloto começa com uma conversa administrativa, depois outros projetos. Nenhum item de implementação foi concluído por esta documentação.
