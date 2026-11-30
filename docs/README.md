@@ -49,3 +49,7 @@ Todos os três documentos permanecem `REQUIRES_REVIEW`.
 ## Memória operacional (30/11/2026)
 
 - [Memória operacional e camada Prata](conhecimento/memoria-operacional.md): primeiro caso de aplicação dos contratos de conhecimento, com diagrama SVG, ontologia candidata e plano de experimentação.
+
+## Cadastro de contexto operacional (30/11/2026)
+
+- [Projetos, pessoas e relações de contexto](contexto/projetos-pessoas-relacoes.md): modelo conceitual de cadastro, papéis por projeto, relações com clientes, parceiros e consórcios, identificação de remetentes e integração ao extrator.
