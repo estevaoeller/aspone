@@ -86,3 +86,7 @@ A saída do extrator deve distinguir projetos, rotinas/responsabilidades, propos
 - [Camada de Conhecimento e Verdade](../conhecimento/camada-conhecimento-verdade.md)
 - [Anotações e proveniência](../conhecimento/anotacoes-e-proveniencia.md)
 - [Implementação incremental](../conhecimento/implementacao-camada-estruturada.md)
+
+## Aplicação ao contexto de projetos (30/11/2026)
+
+O [modelo de projetos, pessoas e relações](projetos-pessoas-relacoes.md) detalha a unicidade lógica da participação pessoa-projeto, os papéis contextualizados, vínculos institucionais e consórcios, afiliações e identificação de remetentes. Não duplicar entidades para representar papéis diferentes; preservar vigência, evidências e permissões. O modelo permanece em revisão, sem schema físico homologado.
