@@ -54,3 +54,7 @@ Avaliar se o objetivo é atendido por agenda de equipe compartilhada, por uma vi
 ## Aprofundamento de identidade (25/11/2026)
 
 [Identidade persistente e cadastro compartilhado](identidade-e-cadastro.md): proposta de IDs, aliases, vínculos, cadastro candidato e resolução de duplicidades (`REQUIRES_REVIEW`).
+
+## Cadastro de projetos, pessoas e organizações (30/11/2026)
+
+- [Projetos, pessoas e relações de contexto](projetos-pessoas-relacoes.md): identidade compartilhada, participação única por pessoa-projeto, papéis e vigência, clientes, parceiros, consórcios e identificação de remetentes. Inclui SVG, diagramas Mermaid e exemplo JSON portátil. Estado: `REQUIRES_REVIEW`.
