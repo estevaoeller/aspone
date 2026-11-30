@@ -79,3 +79,7 @@ As definições transversais de [proveniência, verificação, validade temporal
 - [Implementação incremental](implementacao-camada-estruturada.md)
 
 Propostas `REQUIRES_REVIEW`, sem escolha física ou implantação.
+
+## Memória operacional e camada Prata (30/11/2026)
+
+- [Memória operacional e camada Prata](memoria-operacional.md): ontologia candidata, registro estruturado, processamento diário, projeções, portabilidade e plano de experimentação. Taxonomia temática a revisar após os casos; inferência por API, sem dependência de host local. Estado: `REQUIRES_REVIEW`.
