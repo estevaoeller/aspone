@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="820" viewBox="0 0 1080 820" role="img" aria-labelledby="title desc">
+<title id="title">ASPONE: arquitetura conceitual Bronze, Prata e Ouro</title>
+<desc id="desc">Fontes preservadas no Bronze, conhecimento estruturado e revisável na Prata, produtos de informação no Ouro, utilizados por aplicações autorizadas.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#68778a"/></marker></defs>
+<rect width="1080" height="820" rx="20" fill="#f6f8fb"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#18283a">
+<text x="48" y="48" font-size="29" font-weight="700">ASPONE | Memória operacional</text>
+<text x="48" y="76" font-size="15" fill="#53647a">Arquitetura conceitual de conhecimento compartilhado</text>
+<rect x="48" y="103" width="984" height="72" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<text x="72" y="132" font-size="13" font-weight="700" fill="#53647a">FONTES</text>
+<text x="72" y="156" font-size="17">WhatsApp, e-mails, documentos, atas, transcrições e anotações</text>
+<g stroke="#68778a" stroke-width="2" marker-end="url(#arrow)"><path d="M540 175 V199"/><path d="M540 305 V329"/><path d="M540 535 V559"/><path d="M540 665 V689"/></g>
+<rect x="48" y="201" width="984" height="104" rx="12" fill="#fff4e9" stroke="#b97947"/>
+<text x="72" y="229" font-size="14" font-weight="700" fill="#865026">BRONZE | CAPTURA E PRESERVAÇÃO</text>
+<text x="72" y="257" font-size="21" font-weight="650">Acervo verificável</text>
+<text x="72" y="283" font-size="15">Originais, identidade da fonte, metadados, versões, eventos e proveniência</text>
+<rect x="48" y="331" width="984" height="204" rx="12" fill="#eaf0f6" stroke="#8296ac"/>
+<text x="72" y="360" font-size="14" font-weight="700" fill="#445c76">PRATA | CONHECIMENTO E VERDADE</text>
+<text x="72" y="388" font-size="21" font-weight="650">Registros estruturados, relacionados e revisáveis</text>
+<rect x="72" y="405" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="84" y="426" font-size="14">Identidade e entidades</text><rect x="389" y="405" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="401" y="426" font-size="14">Afirmações e evidências</text><rect x="706" y="405" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="718" y="426" font-size="14">Atividades e pendências</text><rect x="72" y="447" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="84" y="468" font-size="14">Decisões e compromissos</text><rect x="389" y="447" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="401" y="468" font-size="14">Ocorrências e histórico</text><rect x="706" y="447" width="302" height="32" rx="6" fill="#fff" stroke="#c1cedc"/><text x="718" y="468" font-size="14">Correções e vigência</text>
+<text x="72" y="513" font-size="13" fill="#53647a">Extração por API de modelo, validação determinística, revisão humana. Taxonomia a revisar.</text>
+<rect x="48" y="561" width="984" height="104" rx="12" fill="#fff9e4" stroke="#b59a42"/>
+<text x="72" y="589" font-size="14" font-weight="700" fill="#80651b">OURO | PROJEÇÕES DE CONHECIMENTO</text>
+<text x="72" y="617" font-size="21" font-weight="650">Produtos de informação</text>
+<text x="72" y="643" font-size="15">Diário de trabalho, tarefas, histórico por assunto, decisões e relatórios</text>
+<rect x="48" y="691" width="984" height="65" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<text x="72" y="717" font-size="13" font-weight="700" fill="#53647a">CONSUMO AUTORIZADO</text>
+<text x="72" y="741" font-size="17">Watchtower, Chapa, Chefe de Gabinete, RAG e outros agentes</text>
+<text x="48" y="786" font-size="12" fill="#53647a">REQUIRES_REVIEW | 30/11/2026 | Contrato conceitual; armazenamento, taxonomia e tecnologia física em aberto.</text>
+<text x="48" y="803" font-size="12" fill="#53647a">O acervo também pode ser consultado diretamente; as aplicações podem produzir suas próprias projeções autorizadas.</text>
+</g></svg>
