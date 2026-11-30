@@ -1,0 +1,87 @@
+{
+  "run_id": "synthetic-001",
+  "scope_id": "example-admin",
+  "timezone": "America/Sao_Paulo",
+  "window_start": "2026-11-30T00:00:00-03:00",
+  "window_end": "2026-12-01T00:00:00-03:00",
+  "focus_actor_id": "person-a",
+  "context_notes": [],
+  "prior_records": [
+    {
+      "id": "P-001",
+      "type": "pending_item",
+      "title": "Conferir nota fiscal",
+      "description": "Solicitação anterior de conferência",
+      "subject": "Nota fiscal",
+      "operational_state": "open",
+      "evidence": [
+        {
+          "source_ref": "S0",
+          "version": "1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_ref": "S0",
+      "version": "1",
+      "sent_at": "2026-11-29T16:00:00-03:00",
+      "author_id": "person-b",
+      "direction": "incoming",
+      "role": "context",
+      "revoked": false,
+      "text": "Precisamos conferir a nota fiscal."
+    },
+    {
+      "source_ref": "S1",
+      "version": "1",
+      "sent_at": "2026-11-30T09:00:00-03:00",
+      "author_id": "person-a",
+      "direction": "outgoing",
+      "role": "target",
+      "revoked": false,
+      "text": "Já pedi a nota ao fornecedor."
+    },
+    {
+      "source_ref": "S2",
+      "version": "1",
+      "sent_at": "2026-11-30T10:00:00-03:00",
+      "author_id": "person-b",
+      "direction": "incoming",
+      "role": "target",
+      "revoked": false,
+      "text": "A nota chegou, mas ainda não foi conferida."
+    },
+    {
+      "source_ref": "S3",
+      "version": "1",
+      "sent_at": "2026-11-30T11:00:00-03:00",
+      "author_id": "person-a",
+      "direction": "outgoing",
+      "role": "target",
+      "revoked": false,
+      "text": "Vou conferir amanhã."
+    },
+    {
+      "source_ref": "S4",
+      "version": "1",
+      "sent_at": "2026-11-30T12:00:00-03:00",
+      "author_id": "person-b",
+      "direction": "incoming",
+      "role": "target",
+      "revoked": false,
+      "text": "Talvez seja melhor trocar de fornecedor."
+    },
+    {
+      "source_ref": "S5",
+      "version": "1",
+      "sent_at": "2026-11-30T13:00:00-03:00",
+      "author_id": "person-b",
+      "direction": "incoming",
+      "role": "target",
+      "revoked": true,
+      "text": "A nota já foi aprovada."
+    }
+  ]
+}
