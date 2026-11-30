@@ -68,3 +68,7 @@ A publicação destes documentos não autoriza mudanças no banco, infraestrutur
 - [Identidade e cadastro](../contexto/identidade-e-cadastro.md)
 - [Anotações e proveniência](anotacoes-e-proveniencia.md)
 - [Arquitetura](../arquitetura.md)
+
+## Aplicação inicial: memória operacional (30/11/2026)
+
+O [modelo de memória operacional](memoria-operacional.md) detalha o primeiro piloto de extração de atividades, decisões, pendências e histórico. Priorizar portabilidade, inferência por API (OpenRouter ou DeepInfra como candidatos) e revisão da taxonomia após experimentos, sem depender de inferência local. O contrato e a implementação física continuam em revisão.
