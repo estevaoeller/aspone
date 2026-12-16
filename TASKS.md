@@ -21,3 +21,7 @@ Atualizado em **25/11/2026**. Este arquivo **não substitui** o backlog de produ
 ## Continuidade de 25/11/2026
 
 - [ ] `REQUIRES_REVIEW` Revisar [identidade e cadastro](docs/contexto/identidade-e-cadastro.md), [anotações](docs/conhecimento/anotacoes-e-proveniencia.md) e [implementação incremental](docs/conhecimento/implementacao-camada-estruturada.md); escolher padrão de ID e validar cenário sintético antes de implementação. Relacionar ao backlog canônico, sem duplicar tarefas de engenharia.
+
+## Continuidade de 16/12/2026
+
+- [ ] Revisar evidências e limites do [piloto de anexos e extração](docs/integracoes/whatsapp/anexos-extracao.md), mantendo evolução no backlog WH-04 a WH-11; distinguir texto extraído de conhecimento validado.

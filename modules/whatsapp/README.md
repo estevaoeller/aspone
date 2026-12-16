@@ -1,6 +1,6 @@
 # Código da integração WhatsApp
 
-Este diretório contém uma fotografia do núcleo do coletor examinado em 14/11/2026. Não é um pacote de implantação integral nem uma nova versão instalada no host. Os arquivos de ingestão foram copiados do código real; a configuração de ambiente e dados reais não foram copiados.
+Este diretório contém o núcleo do coletor examinado em 14/11/2026 e os incrementos de arquivamento, extração e busca textual verificados em laboratório em 15–16/12/2026. Não é um pacote de implantação integral nem uma nova versão instalada no host. Os arquivos de ingestão foram copiados do código real; a configuração de ambiente e dados reais não foram copiados.
 
 | Arquivo | Responsabilidade |
 | --- | --- |
@@ -9,6 +9,11 @@ Este diretório contém uma fotografia do núcleo do coletor examinado em 14/11/
 | [validate.py](ingest/validate.py) | Conferência de correspondência DB/Markdown |
 | [import_export.py](ingest/import_export.py) | Importação de TXT oficial, com identidade separada |
 | [Dockerfile](ingest/Dockerfile) | Imagem do coletor |
+| [attachment_worker.py](ingest/attachment_worker.py) | Recuperação e arquivamento, hash e tentativas |
+| [attachments.sql](ingest/attachments.sql) | Tabela de anexos e view |
+| [extraction_worker.py](ingest/extraction_worker.py) | PDF, OCR, Office e texto simples |
+| [extraction.sql](ingest/extraction.sql) | Metadados, índices GIN e busca conjunta |
+| [Dockerfile.extraction](ingest/Dockerfile.extraction) | Imagem do extrator com Poppler e Tesseract |
 
 ## Scripts existentes ainda não portados para o repositório público
 
@@ -20,3 +25,7 @@ Não usar configurações ou exemplos reais como fixtures. Não incluir .env, to
 
 - [Integração WhatsApp](../../docs/integracoes/watchtower-whatsapp.md)
 - [Dados](../../docs/integracoes/whatsapp/dados.md)
+
+## Incremento de 16/12/2026
+
+[Anexos, extração e busca textual](../../docs/integracoes/whatsapp/anexos-extracao.md) descreve dependências, migrações, operação e limites. Os workers e SQL foram copiados do ambiente observado. O [Compose de referência](compose.workers.example.yaml) é parametrizado, não uma configuração privada nem stack completa. Reimplantação limpa ainda não testada.

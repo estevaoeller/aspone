@@ -7,6 +7,9 @@ O ASPONE ainda está em desenvolvimento. Cada incremento deve ser documentado co
 | WhatsApp live | Validado no LAB | Saúde e correspondência contínuas, testes de mutação reais |
 | Publicação seletiva | Manual validada | Timer, logs, verificações e falhas tratadas |
 | Recuperação histórica | Piloto | Lotes progressivos, checkpoints, deduplicação e tratamento de mutações |
+| Anexos | Worker e recuperação seletiva validados em LAB | Política por origem, retenção, cobertura e falhas tratadas |
+| Extração e FTS | PDF, OCR, XLSX, PPTX e busca conjunta validados em LAB | Qualidade, reprocessamento e controle de acesso |
+| Áudio e busca semântica | Pendentes | Transcrição, embeddings e avaliação da recuperação híbrida |
 | Continuidade | Backup pontual | Política autorizada, execução periódica, proteção externa e restauração testada |
 | Engenharia | Núcleo do coletor versionado | Publicador e backfill parametrizados, testes e pacote de implantação reproduzível |
 | Contrato de consumo | Em definição | Identidade de fonte, atualizações, proveniência, permissões e versionamento |
@@ -22,3 +25,5 @@ A lista detalhada de entregas, descobertas e dependências está no [To-do list]
 - [Wiki](README.md)
 - [Backlog](backlog.md)
 - [Arquitetura](arquitetura.md)
+
+Evidência de 15–16/12/2026: [anexos e extração](integracoes/whatsapp/anexos-extracao.md).

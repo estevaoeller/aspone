@@ -28,3 +28,7 @@ Markdown interno: conversa/dia, hash de sessão e ID, nome, remetente, ID origin
 - [Implantação](implantacao.md)
 - [Distribuição](sharepoint.md)
 - [Código do coletor](../../../modules/whatsapp/README.md)
+
+## Incremento de 16/12/2026
+
+A tabela `attachments` referencia `messages(session,message_id)`, preserva caminho relativo, hash SHA-256 e metadados. Colunas de extração registram método, versão, hash da fonte e resultado corrente. A view `vw_attachment_content` liga mensagens e conteúdo; `search_watchtower` pesquisa ambas as fontes. Histórico de extrações e segregação de acesso pendentes. Ver [anexos e extração](anexos-extracao.md).

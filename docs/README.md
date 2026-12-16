@@ -8,6 +8,7 @@ Esta árvore é a fonte versionada de documentação de produto, arquitetura e e
 | [Arquitetura](arquitetura.md) | Como as capacidades se relacionam? |
 | [Integração WhatsApp](integracoes/watchtower-whatsapp.md) | O que a primeira fonte implementa? |
 | [Implantação técnica](integracoes/whatsapp/implantacao.md) | Como os componentes são configurados e operados? |
+| [Anexos, extração e busca textual](integracoes/whatsapp/anexos-extracao.md) | Como arquivar, extrair e pesquisar o conteúdo dos anexos? |
 | [Dados e proveniência](integracoes/whatsapp/dados.md) | O que é preservado e como se trata alterações? |
 | [Distribuição SharePoint](integracoes/whatsapp/sharepoint.md) | Como outras pessoas e sistemas consomem o acervo? |
 | [Continuidade e backup](integracoes/whatsapp/operacao.md) | Como verificar, recuperar e manter o fluxo? |

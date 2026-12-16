@@ -1,6 +1,6 @@
 # To-do list do ASPONE
 
-**Atualizado:** 15/11/2026. **Natureza:** backlog vivo de produto e engenharia. Não representa estado operacional. A ordem dos grupos abaixo é uma organização proposta, não compromisso de prazo ou implementação.
+**Atualizado:** 16/12/2026. **Natureza:** backlog vivo de produto e engenharia. Não representa estado operacional. A ordem dos grupos abaixo é uma organização proposta, não compromisso de prazo ou implementação.
 
 ## Como manter
 
@@ -60,17 +60,17 @@ Detalhamento das frentes WH, vinculado aos itens gerais de alimentação, distri
 
 ### P1 — Arquivos e proteção de dados
 
-- [ ] **WH-04 — Download seletivo:** política por origem, autorização e tipo (documento, áudio, imagem, exportação), com limites, falhas e retenção do cache.
-- [ ] **WH-05 — Armazenamento:** distinguir entrada temporária, processamento, originais, derivados e quarentena; separar acervo pessoal e profissional, identidade de origem, permissões, checksum e retenção. Definir destino persistente antes da migração.
+- [ ] **WH-04 — Download seletivo:** política por origem, autorização e tipo (documento, áudio, imagem, exportação), com limites, falhas e retenção do cache. Worker implantado e testado em LAB; recuperação histórica seletiva com timeouts; política por origem e retenção pendentes.
+- [ ] **WH-05 — Armazenamento:** distinguir entrada temporária, processamento, originais, derivados e quarentena; separar acervo pessoal e profissional, identidade de origem, permissões, checksum e retenção. Definir destino persistente antes da migração. Acervo separado do cache, FK e SHA-256 implementados; segregação por classificação, retenção e backup pendentes.
 - [ ] **WH-06 — Backup (ENG-03):** avaliar replicação com rclone e backup versionado, destinos autorizados e separados por classificação, criptografia, verificação e restauração testada. A projeção no SharePoint não substitui backup integral.
-- [ ] **WH-07 — Documentos:** definir extração de texto, OCR, metadados, indexação, associação a fontes e projetos, fila idempotente e reprocessamento.
+- [ ] **WH-07 — Documentos:** definir extração de texto, OCR, metadados, indexação, associação a fontes e projetos, fila idempotente e reprocessamento. PDF/OCR/Office e FTS conjunta validados em LAB; qualidade, testes sintéticos, reprocessamento e acesso pendentes. Ver [anexos e extração](integracoes/whatsapp/anexos-extracao.md).
 
 ### P2 — Áudio e processamento distribuído
 
-- [ ] **WH-08 — Áudio:** captura seletiva, preservação do original, transcrição com timestamps e proveniência, revisão, vínculo à mensagem e publicação autorizada.
+- [ ] **WH-08 — Áudio:** captura seletiva, preservação do original, transcrição com timestamps e proveniência, revisão, vínculo à mensagem e publicação autorizada. Áudios arquivados e identificados como audio_pending; transcrição não implementada.
 - [ ] **WH-09 — Workers de transcrição:** priorizar GPU local, avaliar ambiente alternativo como fallback e distribuir tarefas distintas entre workers simultaneamente disponíveis. Definir modelos, capacidade, custo, privacidade, retry e idempotência.
 - [ ] **WH-10 — Worker externo:** avaliar pacote/script executado em computador autorizado, com intercâmbio de tarefas e resultados via SharePoint, sem exigir acesso à rede privada. Validar política de TI, permissões, autenticação, isolamento e auditoria antes da implantação.
-- [ ] **WH-11 — Orquestração:** estudar fila, leases, roteamento por disponibilidade e capacidade, recuperação de falhas e prevenção de duplicidades; reutilizar a capacidade para OCR, embeddings e extração de documentos.
+- [ ] **WH-11 — Orquestração:** estudar fila, leases, roteamento por disponibilidade e capacidade, recuperação de falhas e prevenção de duplicidades; reutilizar a capacidade para OCR, embeddings e extração de documentos. Workers independentes implantados; orquestração distribuída e leases pendentes.
 
 Nenhum arquivo de conversa, catálogo privado, nome de grupo, credencial ou configuração de ambiente integra este backlog público.
 

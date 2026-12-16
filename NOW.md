@@ -36,3 +36,10 @@ Atualizado em **25/11/2026**. Este registro descreve o repositório consultado n
 - Consolidação documental da proposta de camada estruturada: [identidade](docs/contexto/identidade-e-cadastro.md), [anotações](docs/conhecimento/anotacoes-e-proveniencia.md) e [implementação incremental](docs/conhecimento/implementacao-camada-estruturada.md).
 - Requisito: identificadores escaláveis, estáveis e reutilizáveis. ULID e UUIDv7 ainda em avaliação; nenhuma implementação ou cadastro real publicado.
 - Próximo passo: revisar contratos lógicos e definir piloto sintético, vinculado ao backlog existente. [Histórico](history/2026-11-25-identidade-e-dados-anotados.md).
+
+## 16/12/2026: anexos e extração textual
+
+- Observado em LAB: arquivamento automático, recuperação seletiva, integridade, PDF/OCR/XLSX/PPTX e busca textual conjunta em PostgreSQL.
+- Código e migrações versionados; configuração privada não publicada. [Anexos, extração e busca textual](docs/integracoes/whatsapp/anexos-extracao.md).
+- Limites: timeouts, OCR sem texto, WebP com erro, DOCX/texto simples sem amostras verificadas; implantação limpa não testada.
+- Próximas etapas: transcrição local, qualidade e reprocessamento, interpretação visual e busca semântica. Backup externo adiado pelo responsável. Backlog WH-04 a WH-11.

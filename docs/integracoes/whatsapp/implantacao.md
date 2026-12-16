@@ -54,3 +54,7 @@ Preservar definição Compose, código, volume PostgreSQL, sessão WAHA, configu
 - [Dados](dados.md)
 - [Operação](operacao.md)
 - [Código](../../../modules/whatsapp/README.md)
+
+## Workers de anexos e extração (16/12/2026)
+
+Workers independentes foram testados em laboratório. Ver [procedimentos e limites](anexos-extracao.md) e [código/Compose de referência](../../../modules/whatsapp/README.md). Não substituir configuração operacional privada pelo exemplo sem testar as dependências. Implantação limpa ainda não validada.

@@ -33,6 +33,7 @@ A documentação é mantida no próprio repositório, como Wiki versionada. O RE
 - [Finalidade, benefícios e aplicações](docs/negocio.md)
 - [Arquitetura e responsabilidades](docs/arquitetura.md)
 - [Primeira integração: WhatsApp](docs/integracoes/watchtower-whatsapp.md)
+- [Anexos, extração e busca textual](docs/integracoes/whatsapp/anexos-extracao.md)
 - [Código do coletor experimental](modules/whatsapp/README.md)
 
-**Estado:** primeira integração validada em laboratório; as demais fontes e aplicações consumidoras ainda não constituem uma plataforma integrada. A documentação de implantação específica, credenciais e dados reais não fazem parte deste repositório público.
+**Estado:** primeira integração validada em laboratório, incluindo arquivamento de anexos, extração local e busca textual conjunta (16/12/2026); as demais fontes e aplicações consumidoras ainda não constituem uma plataforma integrada. A documentação de implantação específica, credenciais e dados reais não fazem parte deste repositório público.
