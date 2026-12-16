@@ -43,3 +43,9 @@ Atualizado em **25/11/2026**. Este registro descreve o repositório consultado n
 - Código e migrações versionados; configuração privada não publicada. [Anexos, extração e busca textual](docs/integracoes/whatsapp/anexos-extracao.md).
 - Limites: timeouts, OCR sem texto, WebP com erro, DOCX/texto simples sem amostras verificadas; implantação limpa não testada.
 - Próximas etapas: transcrição local, qualidade e reprocessamento, interpretação visual e busca semântica. Backup externo adiado pelo responsável. Backlog WH-04 a WH-11.
+
+## 16/12/2026: referência central de processamento documental
+
+- Decisão do responsável: consultar sempre Document Ingestion antes de evoluir workers documentais e devolver experiências relevantes à base central.
+- Consultados guia de contribuição, lições, achados e catálogo de ferramentas; diagnóstico por página, auditoria, conversão estruturada e visão local são candidatos para evolução.
+- Nenhuma mudança no runtime por esta decisão. Integração técnica com o motor central e critérios de roteamento ainda em avaliação.

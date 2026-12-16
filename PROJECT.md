@@ -70,3 +70,7 @@ A pessoa responsável define decisões e valida conteúdo. Agentes podem pesquis
 - [Backlog canônico](docs/backlog.md)
 - [Memória de desenvolvimento](_wiki/INDEX.md)
 - [Registro de inicialização](history/2026-11-20-inicializacao-memoria.md)
+
+## Referência transversal de processamento documental (16/12/2026)
+
+Por decisão do responsável, Document Ingestion é a referência permanente para métodos, ferramentas, testes, perfis, auditoria e experiências de conversão documental. Consultá-lo antes de evoluir os workers do ASPONE e devolver aprendizados pelo procedimento de contribuição daquele projeto. O ASPONE mantém a responsabilidade pela aquisição, filas, originais, proveniência e recuperação. A integração de runtime e o compartilhamento de motores permanecem a avaliar; a regra de consulta não implica dependência direta de uma máquina ou instalação.

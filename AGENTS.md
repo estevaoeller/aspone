@@ -48,3 +48,7 @@ Gatilhos: decisão, mudança de direção, aprendizado relevante, nova regra, pe
 
 ## Referência operacional
 Este repositório adota as convenções da Project Memory 3.1.0 como referência de trabalho; suas regras necessárias estão explicitadas aqui. A implementação experimental do ASPONE e a documentação de produto em `docs/` são objetos distintos desta memória de desenvolvimento.
+
+## Referência obrigatória para processamento documental
+
+Antes de projetar, escolher ferramentas ou modificar workers de extração, OCR, conversão, interpretação de figuras ou auditoria documental, consultar o projeto de referência Document Ingestion no ambiente autorizado. Ler seu guia `contribuicoes/COMO-CONTRIBUIR.md`, índice de contribuições, lições, achados e perfis pertinentes. Priorizar a versão local atualizada quando disponível. Não duplicar motores sem justificativa; devolver experiências relevantes como contribuições, sem dados privados. Se a referência estiver indisponível, explicitar a limitação antes de decidir. Localização operacional mantida na documentação privada.
